@@ -8,6 +8,37 @@ import collectionImg from "../assets/projects/collection.jpg";
 
 export const PROJECTS = [
   {
+    title: "Lexagrade — Academic & Finance SaaS",
+    desc: "Multi-tenant platform where many institutes each run their own departments, programs, admissions, courses, grades, results, attendance, and student fees, with subscription billing on top. Every query is automatically confined to the current institute's data, background jobs and email run on Redis queues, and the whole stack ships with Docker behind Nginx.",
+    tech: [
+      "NestJS",
+      "Fastify",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Redis",
+      "BullMQ",
+      "Next.js",
+      "TanStack Query",
+      "Docker",
+      "Nginx",
+    ],
+    link: "https://lexagrade.com",
+  },
+  {
+    title: "IDCMS — ID Card Management System",
+    desc: "Employee ID card system for the Liberia Drug Enforcement Agency: registration with photo, signature, and fingerprint capture, multi-step approvals, card printing, and QR code verification, plus offline registration that syncs once back online.",
+    tech: [
+      "NestJS",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Redis",
+      "Next.js",
+      "AWS S3",
+    ],
+  },
+  {
     title: "Event Management Platform",
     desc: "Full-stack event management and ticket booking system — event listings, booking confirmation, ticket tracking, and payments via the Click.uz gateway.",
     tech: ["React", "Node.js", "MongoDB", "Click.uz API"],

@@ -1,11 +1,22 @@
-# Vaishnav Kumbhar | Software Developer
+# Vaishnav Kumbhar | Full-Stack Developer
 
+Personal portfolio site: a single-page app built with React 19, Vite 7, and Tailwind CSS v4, deployed on Vercel.
 
-Hi, I'm **Vaishnav Kumbhar**, a passionate Software Developer specializing in modern web applications and scalable solutions. I enjoy building impactful products that solve real-world problems using the latest web technologies.
+## About me
 
----
+- 💻 Full-stack developer working with **TypeScript, React, Next.js, NestJS, Node.js, Python/FastAPI, PostgreSQL, Redis, MySQL, and MongoDB**.
+- 🏢 Currently a Software Engineer at **Setupfx Softech**, building forex trading platforms (Python, FastAPI, PostgreSQL, AWS).
+- 🎓 Built **Lexagrade**, a multi-tenant academic and finance SaaS (NestJS, Prisma, PostgreSQL, Redis/BullMQ, Next.js, Docker, Nginx).
+- 🪪 Built **IDCMS**, an employee ID card management system for the Liberia Drug Enforcement Agency (NestJS, Prisma, PostgreSQL, Next.js), with biometrics, QR verification, and offline sync.
+- 🎮 Built 8+ interactive Sanskrit learning games with React, Phaser.js, PHP, and MySQL.
 
-## 🔹 About Me
-- 💻 **Software Developer** with experience in **React, Node.js, PHP, MySQL, MongoDB, Wordpress and Express**.
-- 🎮 Developed web-based **games and interactive applications** using React , MySql and Phaser.
-- 🌐 Strong understanding of **frontend, backend, and database design**
+## Development
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build
+npm run lint
+```
+
+All content lives in `src/data/` (profile, experience, projects, skills, education). Edit those files to update the site.

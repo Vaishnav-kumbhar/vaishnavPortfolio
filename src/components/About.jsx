@@ -23,6 +23,15 @@ export default function About() {
           trading platforms — Python and FastAPI services on PostgreSQL,
           running on AWS.
         </p>
+        <p>
+          I've also built two large systems end to end with NestJS, Prisma,
+          PostgreSQL, and Next.js. Lexagrade is a multi-tenant SaaS for
+          educational institutes, covering academics, admissions, fees, and
+          subscription billing, and it runs in production on Docker and Nginx.
+          IDCMS handles employee ID cards for the Liberia Drug Enforcement
+          Agency: fingerprint enrollment, approval workflows, card printing,
+          QR verification, and offline registration.
+        </p>
       </div>
     </Section>
   );

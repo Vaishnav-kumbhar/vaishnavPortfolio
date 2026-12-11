@@ -50,10 +50,12 @@ export default function Hero() {
 
       <p className="mt-8 leading-relaxed text-zinc-400">
         I build web products end to end — currently forex trading platforms at
-        Setupfx Softech. Before that: Sanskrit learning games and company
-        websites shipped solo as the only engineer at Kloudeva LLC. I work
-        mainly with React, Node.js, Python, FastAPI, PostgreSQL, MySQL, and
-        MongoDB.
+        Setupfx Softech, and recently Lexagrade, a multi-tenant academic SaaS,
+        and an ID card management system for the Liberia Drug Enforcement
+        Agency. Before that: a company website and a ticketing platform as the
+        sole engineer at Kloudeva LLC, and Sanskrit learning games at AB&Kalp.
+        I work mainly with TypeScript, React, Next.js, NestJS, Node.js, Python,
+        FastAPI, PostgreSQL, and Redis.
       </p>
 
       <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm">
