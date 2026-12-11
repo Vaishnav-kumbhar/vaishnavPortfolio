@@ -24,7 +24,7 @@ export default function About() {
           running on AWS.
         </p>
         <p>
-          I've also built two large systems end to end with NestJS, Prisma,
+          As a freelancer, I've built two large systems end to end with NestJS, Prisma,
           PostgreSQL, and Next.js. Lexagrade is a multi-tenant SaaS for
           educational institutes, covering academics, admissions, fees, and
           subscription billing, and it runs in production on Docker and Nginx.

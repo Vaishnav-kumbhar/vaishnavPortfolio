@@ -37,6 +37,7 @@ export const PROJECTS = [
       "Next.js",
       "AWS S3",
     ],
+    link: "https://idcms.ldea.gov.lr",
   },
   {
     title: "Event Management Platform",

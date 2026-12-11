@@ -1,5 +1,25 @@
 export const EXPERIENCES = [
   {
+    role: "Freelance Full-Stack Developer",
+    company: "Independent",
+    location: "Remote — clients in Liberia",
+    period: "Jul 2026 — Present",
+    highlights: [
+      "Built Lexagrade, a multi-tenant academic and finance SaaS for educational institutes: admissions, courses, grades, attendance, student fees, and subscription billing, with automatic per-institute data isolation",
+      "Built IDCMS for the Liberia Drug Enforcement Agency: employee registration with photo, signature, and fingerprint capture, approval workflows, card printing, QR verification, and offline registration with sync",
+      "Owned both systems end to end, from database design and APIs to Docker and Nginx deployment, CI pipelines, error monitoring, and end-to-end tests",
+    ],
+    stack: [
+      "NestJS",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Redis",
+      "Next.js",
+      "Docker",
+    ],
+  },
+  {
     role: "Software Engineer",
     company: "Setupfx Softech OPC Pvt. Ltd",
     period: "Nov 2025 — Present",

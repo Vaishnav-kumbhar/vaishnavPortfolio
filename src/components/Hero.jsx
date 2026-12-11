@@ -50,9 +50,9 @@ export default function Hero() {
 
       <p className="mt-8 leading-relaxed text-zinc-400">
         I build web products end to end — currently forex trading platforms at
-        Setupfx Softech, and recently Lexagrade, a multi-tenant academic SaaS,
-        and an ID card management system for the Liberia Drug Enforcement
-        Agency. Before that: a company website and a ticketing platform as the
+        Setupfx Softech. As a freelancer I built Lexagrade, a multi-tenant
+        academic SaaS, and an ID card management system for the Liberia Drug
+        Enforcement Agency. Before that: a company website and a ticketing platform as the
         sole engineer at Kloudeva LLC, and Sanskrit learning games at AB&Kalp.
         I work mainly with TypeScript, React, Next.js, NestJS, Node.js, Python,
         FastAPI, PostgreSQL, and Redis.
