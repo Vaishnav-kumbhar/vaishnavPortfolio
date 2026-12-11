@@ -48,7 +48,7 @@ export default function Hero() {
       </p>
 
       <p className="mt-8 leading-relaxed text-zinc-400">
-        I build web products end to end — currently forex trading platforms at
+        I build web products end to end — currently a Software Engineer at
         Setupfx Softech. As a freelancer I built Lexagrade, a multi-tenant
         academic SaaS, and an ID card management system for the Liberia Drug
         Enforcement Agency. Before that: a company website and a ticketing

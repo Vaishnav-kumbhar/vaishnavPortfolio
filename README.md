@@ -5,7 +5,7 @@ Personal portfolio site: a single-page app built with React 19, Vite 7, and Tail
 ## About me
 
 - 💻 Full-stack developer working with **TypeScript, React, Next.js, NestJS, Node.js, Python/FastAPI, PostgreSQL, Redis, MySQL, and MongoDB**.
-- 🏢 Currently a Software Engineer at **Setupfx Softech**, building forex trading platforms (Python, FastAPI, PostgreSQL, AWS).
+- 🏢 Currently a Software Engineer at **Setupfx Softech**, building web platforms with Python, FastAPI, PostgreSQL, and AWS.
 - 🎓 Built **Lexagrade**, a multi-tenant academic and finance SaaS (NestJS, Prisma, PostgreSQL, Redis/BullMQ, Next.js, Docker, Nginx).
 - 🪪 Built **IDCMS**, an employee ID card management system for the Liberia Drug Enforcement Agency (NestJS, Prisma, PostgreSQL, Next.js), with biometrics, QR verification, and offline sync.
 - 🎮 Built 8+ interactive Sanskrit learning games with React, Phaser.js, PHP, and MySQL.

@@ -19,9 +19,9 @@ export default function About() {
           stakeholders, not just tickets.
         </p>
         <p>
-          Since November 2025 I've been at Setupfx Softech, building forex
-          trading platforms — Python and FastAPI services on PostgreSQL,
-          running on AWS.
+          Since November 2025 I've been at Setupfx Softech, building web
+          platforms — Python and FastAPI services on PostgreSQL, running on
+          AWS.
         </p>
         <p>
           As a freelancer, I've built two large systems end to end with NestJS, Prisma,
