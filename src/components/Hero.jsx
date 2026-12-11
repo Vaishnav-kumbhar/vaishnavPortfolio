@@ -40,13 +40,6 @@ export default function Hero() {
         {PROFILE.role} · {PROFILE.location}
       </p>
 
-      <p className="mt-3 flex items-center gap-2 text-sm text-zinc-500">
-        <span className="relative flex h-2 w-2">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60"></span>
-          <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
-        </span>
-      </p>
-
       <p className="mt-8 leading-relaxed text-zinc-400">
         I build web products end to end — currently trading platforms at
         Setupfx Softech. As a freelancer I built Lexagrade, a multi-tenant
