@@ -24,7 +24,7 @@ export const EXPERIENCES = [
     company: "Setupfx Softech OPC Pvt. Ltd",
     period: "Nov 2025 — Present",
     highlights: [
-      "Building web platforms end to end — from frontend UI to backend services",
+      "Building trading platforms end to end — from trading UI to backend services",
       "Designing backend APIs with Python and FastAPI, backed by PostgreSQL",
       "Deploying and managing infrastructure on AWS",
     ],

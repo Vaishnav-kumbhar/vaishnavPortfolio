@@ -19,7 +19,7 @@ export default function About() {
           stakeholders, not just tickets.
         </p>
         <p>
-          Since November 2025 I've been at Setupfx Softech, building web
+          Since November 2025 I've been at Setupfx Softech, building trading
           platforms — Python and FastAPI services on PostgreSQL, running on
           AWS.
         </p>
